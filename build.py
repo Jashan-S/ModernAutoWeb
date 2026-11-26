@@ -20,12 +20,23 @@ ROOT = Path(__file__).parent
 SRC = ROOT / "src"
 SITE_URL = "https://www.modernauto.ca"
 
+# Shop photos. {{img:33}} in a page becomes the URL for photo 33.
+# If assets/img/shop/033.jpg exists (run fetch_photos.py), the local copy is used;
+# otherwise the photo is loaded from the old site's server.
+REMOTE_IMG = "https://www.modernauto.ca/images/ModernAuto2012%20{n:03d}.JPG"
+
+
+def img_url(m):
+    n = int(m.group(1))
+    local = ROOT / "assets" / "img" / "shop" / f"{n:03d}.jpg"
+    return f"assets/img/shop/{n:03d}.jpg" if local.exists() else REMOTE_IMG.format(n=n)
+
 partials = {p.stem: p.read_text() for p in (SRC / "partials").glob("*.html")}
 layout = partials.pop("layout")
 
 NAV = [
-    ("services", "services.html", "Repairs"),
-    ("collision", "collision.html", "Body shop"),
+    ("services", "services.html", "Services"),
+    ("collision", "collision.html", "Collision"),
     ("fleet", "fleet.html", "Fleet &amp; inspections"),
     ("about", "about.html", "About"),
     ("contact", "contact.html", "Contact"),
@@ -50,6 +61,7 @@ for page in pages:
     html = layout.replace("{{content}}", body)
     for name, content in partials.items():
         html = html.replace("{{" + name + "}}", content)
+    html = re.sub(r"\{\{img:(\d+)\}\}", img_url, html)
     html = (
         html.replace("{{nav}}", nav_html(meta.get("nav", "")))
         .replace("{{title}}", meta["title"])

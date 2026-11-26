@@ -23,7 +23,8 @@ Edit the source files in `src/`, not the HTML files in the root:
 
 - `src/pages/*.html`: the content of each page
 - `src/partials/layout.html`: header, footer and mobile action bar (shared by every page)
-- `src/partials/visit.html`: hours, address and map block
+- `src/partials/find.html`: hours, address and map block
+- `src/partials/quote.html`: the 4-step quote form
 - `src/partials/coupons.html`: current offers
 - `src/partials/schema.html`: business details for Google
 
@@ -51,6 +52,20 @@ In the repo on GitHub: **Settings > Pages > Build and deployment > Deploy from a
 1. Add a file named `CNAME` containing `www.modernauto.ca`.
 2. At the domain registrar, point `www` (CNAME record) to `jashan-s.github.io`, and the bare domain to GitHub Pages' IP addresses (listed in GitHub's Pages docs).
 3. In Settings > Pages, set the custom domain and tick "Enforce HTTPS".
+
+## Photos
+
+Pages reference shop photos as `{{img:33}}` (photo 33 from the old site). Until the photos are copied into the repo, they load from the old modernauto.ca server. **Before moving the domain**, run:
+
+```bash
+pip install pillow
+python3 fetch_photos.py
+python3 build.py
+```
+
+## Google reviews
+
+Paste the shop's own Google reviews into the `REVIEWS` list at the top of `assets/js/main.js`.
 
 ## Booking form
 

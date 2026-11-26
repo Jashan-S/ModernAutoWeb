@@ -1,102 +1,22 @@
 ---
-title: Book a Service or Get a Body Estimate | Modern Auto Mississauga
-description: Book auto repair online, send photos for a free collision estimate, or arrange a fleet inspection at Modern Auto, 1116 Mid-Way Blvd, Mississauga. Call (905) 677-0955.
+title: Get a Quote | Modern Auto Repair & Body Shop, Mississauga
+description: Request a repair quote or a free body estimate online, text photos of damage, or call (905) 677-0955. 1116 Mid-Way Blvd, Unit 8, Mississauga. Open Mon to Sat, 9 am to 6 pm.
 path: /contact.html
 nav: contact
 ---
-    <section class="page-head">
+    <section class="page-hero">
+      <img class="hero__img" src="{{img:12}}" alt="">
       <div class="wrap">
         <p class="crumbs"><a href="./">Home</a> / Contact</p>
-        <h1>Book a service or get an estimate</h1>
-        <p class="lede">Send a request and we'll call you back to confirm a time. Booking online gets you 5% off your invoice.</p>
-      </div>
-    </section>
-
-    <section class="section" id="book">
-      <div class="wrap split split--top">
-        <div class="ro">
-          <div class="ro__head">
-            <h2 class="ro__title">Repair order</h2>
-            <span class="ro__no">Online booking, 5% off</span>
-          </div>
-          <form class="ro__body" id="request-form" novalidate enctype="multipart/form-data">
-            <fieldset class="field">
-              <legend>What do you need?</legend>
-              <div class="choices">
-                <label class="choice"><input type="radio" name="request_type" value="service" checked><span>Repair or maintenance</span></label>
-                <label class="choice"><input type="radio" name="request_type" value="estimate"><span>Body estimate</span></label>
-                <label class="choice"><input type="radio" name="request_type" value="fleet"><span>Fleet or inspection</span></label>
-              </div>
-            </fieldset>
-
-            <div class="field-row">
-              <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
-              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
-            </div>
-            <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
-
-            <div class="field-row">
-              <div class="field"><label for="vehicle">Vehicle</label><input id="vehicle" name="vehicle" placeholder="e.g. 2017 Honda Civic" required></div>
-              <div class="field">
-                <label for="service">Service</label>
-                <select id="service" name="service">
-                  <option value="">Not sure, please check it</option>
-                  <option>Brakes</option>
-                  <option>Oil change and maintenance</option>
-                  <option>Check engine light or diagnostics</option>
-                  <option>Suspension, alignment or tires</option>
-                  <option>Air conditioning</option>
-                  <option>Transmission</option>
-                  <option>Electrical or battery</option>
-                  <option>Exhaust</option>
-                  <option>Collision or body damage</option>
-                  <option>Paint, rust or rust-proofing</option>
-                  <option>Safety certificate</option>
-                  <option>Commercial annual inspection (yellow sticker)</option>
-                  <option>Fleet service</option>
-                  <option>Something else</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field-row">
-              <div class="field"><label for="date">Preferred day</label><input id="date" name="preferred_day" type="date"></div>
-              <div class="field">
-                <label for="time">Preferred time</label>
-                <select id="time" name="preferred_time"><option>Morning drop-off</option><option>Afternoon</option><option>Any time</option></select>
-              </div>
-            </div>
-
-            <div class="field"><label for="notes">What's going on?</label><textarea id="notes" name="details" placeholder="Noises, warning lights, where the damage is, insurance claim number if you have one"></textarea></div>
-
-            <div class="field" data-photo-field hidden>
-              <label for="photos">Photos of the damage</label>
-              <input id="photos" name="photos" type="file" accept="image/*" multiple>
-              <p class="hint">Take a wide shot of the whole side and a close-up of each damaged area. Or text them to <a href="sms:+14165640955">(416) 564-0955</a>.</p>
-            </div>
-
-            <div class="hp" aria-hidden="true"><label>Leave empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-
-            <button class="btn btn--primary" type="submit" data-label="Send request">Send request</button>
-            <p class="form-note">We'll call you to confirm. This is a request, not a confirmed appointment.</p>
-            <div class="form-status" role="status" tabindex="-1"></div>
-          </form>
-          <div class="ro__perf" aria-hidden="true"></div>
-        </div>
-
-        <div>
-          <h2>Rather talk to someone?</h2>
-          <ul class="contact-lines">
-            <li>Shop: <a href="tel:+19056770955">(905) 677-0955</a></li>
-            <li>Cell or text: <a href="tel:+14165640955">(416) 564-0955</a></li>
-            <li>Email: <a href="mailto:modernautorepairandbodyshop@gmail.com">modernautorepairandbodyshop@gmail.com</a></li>
-          </ul>
-          <div class="review-cta">
-            <h3>Fastest body estimate</h3>
-            <p>Text two or three photos of the damage with your name and vehicle to <a href="sms:+14165640955">(416) 564-0955</a>.</p>
-          </div>
+        <span class="eyebrow">Contact</span>
+        <h1>Get a quote or book a visit</h1>
+        <p class="lede">Send a request, call, or text photos. Quotes requested online get 5% off.</p>
+        <div class="btn-row">
+          <a class="btn btn--yellow" href="tel:+19056770955"><svg aria-hidden="true"><use href="#i-phone"/></svg>(905) 677-0955</a>
+          <a class="btn btn--ghost" href="sms:+14165640955"><svg aria-hidden="true"><use href="#i-text"/></svg>Text (416) 564-0955</a>
         </div>
       </div>
     </section>
 
-    {{visit}}
+    {{quote}}
+    {{find}}

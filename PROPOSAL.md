@@ -28,6 +28,15 @@ The single biggest win is outside the website itself: a fully filled-in **Google
 | No search-engine setup (structured data, sitemap, page descriptions) | Lower ranking in Google Maps and search |
 | Dated `.htm` pages, no copyright year | Looks unmaintained, which suggests the shop might be too |
 
+## Revision 2 (after first feedback)
+
+- Restyled after the reference mockup: full-width shop photo hero, heavy italic headlines, pill buttons, floating nav, yellow specials band, scrolling ticker. The collision page follows the PAL Auto layout (photo cards plus an insurance banner).
+- Brand yellow taken from Tony's business card and the inspection-station sign (#FFF200), with the card's red and black.
+- Real shop photos from the old site.
+- New "What's that light on your dash?" decoder that links straight into a quote.
+- 4-step quote form (Need, Vehicle, You, Send) with photo upload for body work.
+- Hours updated to Mon to Sat, 9 am to 6 pm, Sunday closed. Address now includes Unit 8.
+
 ## 2. What the new site includes
 
 Ranked by expected impact on revenue.
@@ -54,18 +63,20 @@ The site uses the information from the current site and the shop's Yellow Pages 
 
 | Item | What the draft currently says | Confirm or correct |
 |---|---|---|
-| **Hours** | Mon to Fri 8 am to 6 pm, Sat 9 am to 2 pm, Sun closed (**placeholder**) | Real hours. Change them in `assets/js/main.js`, `src/partials/visit.html` and `src/partials/schema.html` |
+| Hours | Mon to Sat 9 am to 6 pm, Sun closed (**confirmed**) | Done |
 | Phone labels | 905 number = "Shop", 416 number = "Cell or text" | Is that what B- and C- mean? Is it OK to text photos to the cell? |
 | Insurance claims | "We deal with the adjuster for you" | Does the shop handle the adjuster directly? |
 | Towing | "If the car can't be driven, we'll help arrange getting it to the shop" | Does the shop tow, or have a tow partner? (The logo is a tow truck.) |
-| Inspections | Safety standards certificates and yellow-sticker inspections | Confirm the shop is a licensed Motor Vehicle Inspection Station for both |
+| Inspections | Safety standards certificates and yellow-sticker inspections. The old site shows the Motor Vehicle Inspection Station sign | Confirm the MVIS licence is current and covers both |
 | Pre-purchase inspections | Listed on the fleet page | Offered? |
 | Pick-up step | "Show you the old parts if you want" | OK to promise? |
 | 5% discount | Applies to the whole invoice when booking online or mentioning the site, taxes extra | Any exclusions (for example, insurance-paid jobs)? |
 | Free estimates | "Free written estimates" for body work | Confirm |
 | Languages | Not mentioned | If the shop serves customers in Punjabi or Hindi, saying so on the site is a strong draw in Peel Region |
 | Warranty | Not mentioned | If there's a parts and labour warranty, it should be on the site |
-| Photos | None yet (the site uses no stock photos) | Take 6 to 10 real photos: shop front, bays, Tony at work, a finished paint job. Real photos beat stock |
+| Photos | Uses the shop's own 2012 photos from the old site | Fine for now. Newer photos (current storefront, recent paint jobs) would be better. Run `fetch_photos.py` before the domain switch |
+| Google reviews | Section links to Google; no reviews copied yet | Paste 6 to 8 of the shop's own Google reviews into `REVIEWS` in `assets/js/main.js` |
+| Unit number | Unit 8 (from the business card) | Confirm |
 
 ## 4. Changes outside the website (high impact, low cost)
 
